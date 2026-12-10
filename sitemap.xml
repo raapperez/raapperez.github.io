@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://raapperez.github.io/music/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -69,6 +69,12 @@
   <url>
     <loc>https://raapperez.github.io/music/queen-of-the-last-hour/</loc>
     <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://raapperez.github.io/music/between-the-pages/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
