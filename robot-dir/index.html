@@ -37,8 +37,64 @@
   "publisher": { "@type": "Organization", "name": "Gryphon Entertainment", "url": "https://raapperez.github.io/" },
   "operatingSystem": "Android",
   "applicationCategory": "GameApplication",
-  "inLanguage": "en",
+  "inLanguage": ["en", "pt"],
   "keywords": "platform game, one-touch platformer, robot game, auto-runner, Android platform game"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Robot DIR free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Robot DIR will be free to download and play, with no in-app purchases. It is supported by ads: at most one full-screen ad each time you start the game, and optional ones you can watch to skip or unlock a level or to earn nuts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you play?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With one finger. DIR rolls on his own, and you tap anywhere on the screen to use the power of the last platform he touched, such as a jump, a burst of speed or a flip of gravity."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many levels are there?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There are 90 levels in three worlds: Platform, Boiler and Furnace. The first two worlds are open from the start. Golden nuts open the Furnace, or you can spend regular nuts instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I play offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The levels are part of the game, so you can play without an internet connection. Only the ads, and the rewards for watching them, need one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it Robot DIR or Robô DIR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both. Robot DIR is the English name and Robô DIR is the Portuguese one. The game follows your phone’s language: Portuguese if it is set to Portuguese, English otherwise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When does it come out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Robot DIR is coming soon to Android. There is no release date yet."
+      }
+    }
+  ]
 }
 </script>
 <style>
@@ -100,6 +156,8 @@
   .bots .stage img { max-height: 150px; width: auto; }
   .bots strong { display: block; font-size: 16px; }
 
+  .faq h3 { margin: 20px 0 4px; font-size: 17px; line-height: 1.35; color: var(--lime); }
+
   .screen img { width: 100%; border: 2px solid var(--line); border-radius: 6px; }
 
   footer { padding: 40px 0 32px; text-align: center; color: var(--dim); font-size: 13px; }
@@ -128,7 +186,7 @@
     <div class="intro">
       <h1>Robot DIR</h1>
       <p class="tagline">One robot, one wheel, one tap. Go get your friends back.</p>
-      <p>DIR never stops rolling. Every platform he touches lends him its power, and he keeps it until he lands on the next one. When to use it is up to you: tap anywhere, at just the right moment, to jump the gap, flip gravity or turn around in mid-air.</p>
+      <p>Robot DIR (Robô DIR in Portuguese) is a free one-touch platform game for Android about a little robot who never stops rolling. Every platform DIR touches lends him its power, and he keeps it until he lands on the next one. When to use it is up to you: tap anywhere, at just the right moment, to jump the gap, flip gravity or turn around in mid-air.</p>
       <p class="soon">Coming soon to Android</p>
     </div>
 
@@ -171,7 +229,7 @@
     </section>
 
     <section>
-      <h2>Three worlds, 90 levels</h2>
+      <h2>Three worlds, 90 platform levels</h2>
       <figure class="screen"><picture><source srcset="assets/images/world-select.webp" type="image/webp"><img src="assets/images/world-select.jpg" alt="The world selection screen: Platform, Boiler and Furnace on a green display, each with its count of golden nuts" width="855" height="480" loading="lazy"></picture></figure>
       <ul class="features" style="margin-top:20px">
         <li><strong>Learn the ropes in Platform</strong>, then head into the Boiler and the Furnace.</li>
@@ -180,6 +238,24 @@
         <li><strong>Spend your nuts on a stronger magnet</strong> that pulls in the ones you would have missed.</li>
         <li><strong>Free, with no in-app purchases.</strong> Stuck on a level? Watch an ad to skip it.</li>
       </ul>
+    </section>
+
+    <section>
+      <h2>Questions and answers</h2>
+      <div class="faq">
+        <h3>Is Robot DIR free?</h3>
+        <p>Yes. Robot DIR will be free to download and play, with no in-app purchases. It is supported by ads: at most one full-screen ad each time you start the game, and optional ones you can watch to skip or unlock a level or to earn nuts.</p>
+        <h3>How do you play?</h3>
+        <p>With one finger. DIR rolls on his own, and you tap anywhere on the screen to use the power of the last platform he touched, such as a jump, a burst of speed or a flip of gravity.</p>
+        <h3>How many levels are there?</h3>
+        <p>There are 90 levels in three worlds: Platform, Boiler and Furnace. The first two worlds are open from the start. Golden nuts open the Furnace, or you can spend regular nuts instead.</p>
+        <h3>Can I play offline?</h3>
+        <p>Yes. The levels are part of the game, so you can play without an internet connection. Only the ads, and the rewards for watching them, need one.</p>
+        <h3>Is it Robot DIR or Robô DIR?</h3>
+        <p>Both. Robot DIR is the English name and Robô DIR is the Portuguese one. The game follows your phone’s language: Portuguese if it is set to Portuguese, English otherwise.</p>
+        <h3>When does it come out?</h3>
+        <p>Robot DIR is coming soon to Android. There is no release date yet.</p>
+      </div>
     </section>
   </div>
 </main>
