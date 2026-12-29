@@ -210,6 +210,8 @@
   .song-card.alt:hover, .song-card.alt:focus-visible { border-color: var(--steel); }
   .song-art {
     width: 100%;
+    height: auto;
+    object-fit: cover;
     aspect-ratio: 16 / 9;
     display: block;
     border-radius: 4px;
@@ -288,23 +290,10 @@
 
     <div class="songs">
       <a class="song-card" href="/music/two-blades-one-heart/">
-        <svg class="song-art" viewBox="0 0 320 180" role="img" aria-label="Two crossed swords beneath falling cherry petals">
-          <g stroke="#9fd6ff" stroke-width="3" stroke-linecap="round" fill="none">
-            <path d="M112 132 L196 54"/>
-            <path d="M208 132 L124 54"/>
-          </g>
-          <g stroke="#ff8fb1" stroke-width="5" stroke-linecap="round">
-            <path d="M104 140 L118 126"/>
-            <path d="M216 140 L202 126"/>
-          </g>
-          <g fill="#ff8fb1" opacity=".85">
-            <ellipse cx="68" cy="44" rx="7" ry="4" transform="rotate(-25 68 44)"/>
-            <ellipse cx="248" cy="38" rx="6" ry="3.5" transform="rotate(20 248 38)"/>
-            <ellipse cx="92" cy="94" rx="5" ry="3" transform="rotate(35 92 94)"/>
-            <ellipse cx="236" cy="104" rx="6" ry="3.5" transform="rotate(-15 236 104)"/>
-            <ellipse cx="160" cy="26" rx="5" ry="3" transform="rotate(10 160 26)"/>
-          </g>
-        </svg>
+        <picture>
+          <source srcset="assets/images/two-blades-one-heart.webp" type="image/webp">
+          <img class="song-art" src="assets/images/two-blades-one-heart.jpg" alt="A dark-haired swordswoman with red eyes kneeling at night, a sword standing behind her" width="640" height="360" loading="lazy">
+        </picture>
         <div>
           <div class="number">Song 01</div>
           <h2>Two Blades, One Heart</h2>
@@ -314,18 +303,10 @@
       </a>
 
       <a class="song-card alt" href="/music/queen-of-the-last-hour/">
-        <svg class="song-art" viewBox="0 0 320 180" role="img" aria-label="A pixel crown above a countdown reading one second">
-          <g fill="#9fd6ff">
-            <path d="M112 56h16v16h-16zM144 40h16v16h-16zM176 40h16v16h-16zM208 56h16v16h-16z"/>
-            <path d="M112 72h112v16H112z"/>
-            <path d="M128 88h80v12h-80z" opacity=".6"/>
-          </g>
-          <g fill="#ff8fb1">
-            <path d="M104 120h8v8h-8zM120 120h8v24h-8zM136 120h8v8h-8zM136 136h8v8h-8z"/>
-            <path d="M160 128h8v8h-8z" opacity=".7"/>
-            <path d="M184 120h8v24h-8zM200 120h8v8h-8zM200 136h8v8h-8zM216 120h8v24h-8z"/>
-          </g>
-        </svg>
+        <picture>
+          <source srcset="assets/images/queen-of-the-last-hour.webp" type="image/webp">
+          <img class="song-art" src="assets/images/queen-of-the-last-hour.jpg" alt="A pixel-art queen firing a beam of light at a giant tentacled machine above a ruined city" width="640" height="360" loading="lazy">
+        </picture>
         <div>
           <div class="number">Song 02</div>
           <h2>Queen of the Last Hour</h2>
@@ -334,18 +315,10 @@
         </div>
       </a>
       <a class="song-card gold" href="/music/between-the-pages/">
-        <svg class="song-art" viewBox="0 0 320 180" role="img" aria-label="An open book with paper stars rising from its pages">
-          <g fill="none" stroke="#f5c46b" stroke-width="3" stroke-linejoin="round">
-            <path d="M160 140 C136 128 108 126 84 132 L84 70 C108 64 136 66 160 78 Z"/>
-            <path d="M160 140 C184 128 212 126 236 132 L236 70 C212 64 184 66 160 78 Z"/>
-          </g>
-          <g fill="#f5c46b">
-            <path d="M150 40l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z"/>
-            <path d="M196 26l2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z" opacity=".8"/>
-            <path d="M118 30l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" opacity=".7"/>
-          </g>
-          <g fill="#ff8fb1" opacity=".85"><circle cx="226" cy="50" r="3"/><circle cx="96" cy="52" r="2.5"/></g>
-        </svg>
+        <picture>
+          <source srcset="assets/images/between-the-pages.webp" type="image/webp">
+          <img class="song-art" src="assets/images/between-the-pages.jpg" alt="Mei riding a red dragon above the clouds with Babi, her tiny white dog, in her arms" width="640" height="360" loading="lazy">
+        </picture>
         <div>
           <div class="number">Song 03</div>
           <h2>Between the Pages</h2>
@@ -354,20 +327,10 @@
         </div>
       </a>
       <a class="song-card leaf" href="/music/the-story-that-they-tell/">
-        <svg class="song-art" viewBox="0 0 320 180" role="img" aria-label="A mug of ale beside a drawn bow and arrow">
-          <g fill="none" stroke="#f5c46b" stroke-width="3" stroke-linejoin="round">
-            <path d="M72 78 H116 V136 H72 Z"/>
-            <path d="M116 90 H130 V122 H116"/>
-            <path d="M86 92 V122 M102 92 V122" opacity=".6"/>
-          </g>
-          <g fill="#f6f1fb"><circle cx="78" cy="74" r="8"/><circle cx="94" cy="70" r="10"/><circle cx="110" cy="74" r="8"/></g>
-          <g fill="none" stroke="#7fd694" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M206 36 C250 58 250 122 206 144" stroke-width="4"/>
-            <path d="M206 36 L176 90 L206 144" stroke-width="1.5" opacity=".8"/>
-            <path d="M176 90 H262" stroke-width="3"/>
-          </g>
-          <path d="M274 90 L260 83 V97 Z" fill="#7fd694"/>
-        </svg>
+        <picture>
+          <source srcset="assets/images/the-story-that-they-tell.webp" type="image/webp">
+          <img class="song-art" src="assets/images/the-story-that-they-tell.jpg" alt="A red-haired archer in a green cloak drawing her bow outside a tavern at sunset, a dragon in the sky" width="640" height="360" loading="lazy">
+        </picture>
         <div>
           <div class="number">Song 04</div>
           <h2>The Story That They Tell</h2>
