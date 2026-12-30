@@ -102,6 +102,19 @@
     .studio .crest { order: 0; width: 160px; margin: 0 auto; }
   }
 
+  .shortcuts { list-style: none; margin: 0 0 40px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 0; }
+  .shortcuts li { width: 20%; padding: 0 8px; }
+  .shortcuts a { display: block; text-align: center; text-decoration: none; font-size: 13px; font-weight: 600; line-height: 1.3; }
+  .shortcuts img { display: block; width: 100%; max-width: 96px; height: auto; margin: 0 auto 8px; border-radius: 22%;
+    outline: 1px solid rgba(201, 162, 74, .35); transition: transform .15s ease; }
+  .shortcuts a:hover { color: var(--gold-light); }
+  .shortcuts a:hover img { transform: translateY(-2px); }
+  @media (max-width: 600px) {
+    header { padding: 24px 0 8px; }
+    .shortcuts li { width: 33.33%; }
+    .shortcuts img { max-width: 84px; }
+  }
+
   .game-card {
     display: grid;
     grid-template-columns: 220px 1fr;
@@ -181,6 +194,16 @@
 <main>
   <div class="wrap">
     <div class="intro">
+      <nav aria-label="Games and music">
+        <ul class="shortcuts">
+          <li><a href="/robot-dir/"><img src="assets/images/icons/robot-dir.webp" alt="" width="192" height="192">Robot DIR</a></li>
+          <li><a href="/swamp-adventure/"><img src="assets/images/icons/swamp-adventure.webp" alt="" width="192" height="192">Swamp Adventure</a></li>
+          <li><a href="/the-halden-building/"><img src="assets/images/icons/the-halden-building.webp" alt="" width="192" height="192">The Halden Building</a></li>
+          <li><a href="/hollow-dream/"><img src="assets/images/icons/hollow-dream.webp" alt="" width="192" height="192">Hollow Dream</a></li>
+          <li><a href="/music/"><img src="assets/images/icons/music.webp" alt="" width="192" height="192">Music</a></li>
+        </ul>
+      </nav>
+
       <div class="studio">
         <picture class="crest">
           <source srcset="assets/images/gryphon.webp" type="image/webp">
